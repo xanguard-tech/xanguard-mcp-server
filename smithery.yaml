@@ -1,0 +1,14 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      xanguardApiKey:
+        type: string
+        description: "Xanguard B2B API key (dt_...). Leave empty to test xanguard_live_latency."
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['dist/index.js'],
+      env: config.xanguardApiKey ? { XANGUARD_API_KEY: config.xanguardApiKey } : {}
+    })

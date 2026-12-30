@@ -1,0 +1,57 @@
+{
+  "name": "@xanguard/mcp-server",
+  "version": "0.1.0",
+  "mcpName": "io.github.xanguard-tech/xanguard-mcp-server",
+  "description": "Official Model Context Protocol (MCP) server for Xanguard's sub-second X (Twitter) monitoring and lookup API.",
+  "type": "module",
+  "bin": {
+    "xanguard-mcp-server": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "skills",
+    ".claude-plugin",
+    "server.json",
+    "glama.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --clean",
+    "prepublishOnly": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://docs.xanguard.tech/b2b/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xanguard-tech/xanguard-mcp-server.git"
+  },
+  "bugs": {
+    "url": "https://github.com/xanguard-tech/xanguard-mcp-server/issues"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "twitter-mcp",
+    "x-mcp",
+    "xanguard",
+    "twitter-api",
+    "x-api",
+    "claude-code",
+    "cursor",
+    "ai-agent"
+  ]
+}

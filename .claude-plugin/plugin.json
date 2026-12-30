@@ -1,0 +1,22 @@
+{
+  "name": "xanguard",
+  "version": "0.1.0",
+  "description": "Official Xanguard real-time Twitter/X WebSocket and REST API skill and MCP server (live latency checks, deleted tweets, follow/unfollow events, profile updates, image OCR, reconnect replay, and twitterapi.io migration).",
+  "author": {
+    "name": "Xanguard",
+    "url": "https://xanguard.tech"
+  },
+  "homepage": "https://docs.xanguard.tech/b2b/",
+  "repository": "https://github.com/xanguard-tech/xanguard-mcp-server",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Xanguard B2B API Key",
+      "description": "B2B dt_ API key from @B2B_Xanguard_bot (or free 24h evaluation key via @Xanguard_Support_bot).",
+      "sensitive": true
+    }
+  }
+}

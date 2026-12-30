@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.xanguard-tech/xanguard-mcp-server",
+  "title": "Xanguard Real-Time X/Twitter MCP Server",
+  "description": "Sub-second X/Twitter monitoring, profile and post lookups, and live latency checks powered by proprietary real-time infrastructure.",
+  "version": "0.1.0",
+  "websiteUrl": "https://docs.xanguard.tech/b2b/",
+  "icons": [
+    {
+      "src": "https://xanguard.tech/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    },
+    {
+      "src": "https://xanguard.tech/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": ["any"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/xanguard-tech/xanguard-mcp-server",
+    "source": "github"
+  }
+}
