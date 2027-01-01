@@ -10,7 +10,7 @@ permissions:
   id-token: write
 
 env:
-  MCP_PUBLISHER_VERSION: v1.8.61
+  MCP_PUBLISHER_VERSION: v1.8.67
 
 jobs:
   publish:

@@ -2,9 +2,7 @@
 
 Official Model Context Protocol (MCP) server and coding-agent skill for [Xanguard](https://xanguard.tech/b2b/)'s sub-second X (Twitter) monitoring and lookup API.
 
-<!-- Glama score badge (uncomment after Glama indexes this repo):
-[![Xanguard MCP server](https://glama.ai/mcp/servers/@xanguard-tech/xanguard-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/@xanguard-tech/xanguard-mcp-server)
--->
+[![xanguard-tech/xanguard-mcp-server MCP server](https://glama.ai/mcp/servers/xanguard-tech/xanguard-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/xanguard-tech/xanguard-mcp-server)
 
 - **Live 7-day B2B WebSocket telemetry (30/12/2026 13:01 UTC, [speed.json](https://xanguard.tech/speed.json)):** `p25 = 168 ms`, **`p50 = 196 ms`**, `p90 = 338 ms`, **`p95 = 411 ms`**, **`p99 = 602 ms`**, `74.3%` under 250 ms, **`99.9%` under 1s** (`n = 219,990` tweets, `2,458` tracked handles), **`100.0%` 30d/90d uptime** (`0` incidents).
 - **Pricing:** Flat-rate B2B plans start at `$49/mo` (`10` handles), `$99/mo` (`25`), `$129/mo` (`50`), up to `10,000` handles, paid in SOL with no auto-renew ([pricing](https://xanguard.tech/b2b/pricing/)). Free 24-hour evaluation keys are available via [@Xanguard_Support_bot](https://t.me/Xanguard_Support_bot) or [xanguard.tech/contact/](https://xanguard.tech/contact/).
@@ -71,6 +69,13 @@ This repository also ships:
 1. `skills/xanguard/SKILL.md`: Compatible coding-agent skill (zero unverified package install commands).
 2. `.claude-plugin/plugin.json` and `.claude-plugin/marketplace.json`: Claude plugin catalog manifests.
 3. `server.json` (Official MCP Registry `io.github.xanguard-tech/xanguard-mcp-server`, GitHub Actions OIDC via Cosign-verified `mcp-publisher` `v1.8.61`), `glama.json`, and `smithery.yaml`.
+
+## Glama MCP Directory
+
+View the [`xanguard-tech/xanguard-mcp-server` listing on Glama](https://glama.ai/mcp/servers/xanguard-tech/xanguard-mcp-server) to:
+
+1. Browse all 8 tools and inspect the server's quality score.
+2. Test the server online before installing using [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## Links
 
