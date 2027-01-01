@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Xanguard MCP Server",
+  "description": "Official Model Context Protocol (MCP) server and coding-agent skill for Xanguard real-time Twitter/X monitoring, live latency telemetry, watchlist management, and profile/tweet lookups.",
+  "branch": "main",
+  "folders": [
+    "docs",
+    "skills"
+  ],
+  "excludeFiles": [
+    "LICENSE",
+    "package-lock.json"
+  ],
+  "rules": [
+    "Run @xanguard/mcp-server over stdio via npx -y github:xanguard-tech/xanguard-mcp-server or Streamable HTTP via --http --port 8788.",
+    "Call xanguard_live_latency with zero API key required to read live hourly percentiles and 90-day uptime from https://xanguard.tech/speed.json.",
+    "Pass your B2B dt_ API key through the XANGUARD_API_KEY environment variable; never pass ?api_key= in REST query strings.",
+    "Use xanguard_configure_stream to set ocr_mode ('inline', 'followup', 'off'), late_delivery, immediate, and timing; reconnect active WebSockets to apply.",
+    "Use xanguard_add_target, xanguard_list_targets, and xanguard_remove_target to manage monitored Twitter/X handles.",
+    "For full WebSocket opcode and REST API docs, also consult /xanguard-tech/xanguard-docs on Context7."
+  ]
+}
