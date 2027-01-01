@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Real-time Twitter/X WebSocket and REST API skill and MCP server by Xanguard.",
-    "version": "0.1.0"
+    "version": "0.1.1"
   },
   "plugins": [
     {
       "name": "xanguard",
       "source": "./",
-      "description": "Stream real-time Twitter/X posts, deleted tweets, follow/unfollow events, profile updates, and image OCR contract addresses in sub-second latency, or migrate from twitterapi.io.",
-      "version": "0.1.0",
+      "description": "Stream real-time Twitter/X posts, deleted tweets, follow/unfollow events, profile updates, and image OCR contract addresses in sub-second latency.",
+      "version": "0.1.1",
       "author": {
         "name": "Xanguard"
       },
@@ -27,11 +27,10 @@
         "twitter-websocket",
         "twitter-mcp",
         "x-mcp",
-        "twitterapi-io-alternative",
         "deleted-tweets",
         "follow-tracker",
         "crypto-trading-bot",
-        "polymarket"
+        "prediction-markets"
       ],
       "tags": [
         "twitter",

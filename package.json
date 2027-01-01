@@ -1,8 +1,8 @@
 {
   "name": "@xanguard/mcp-server",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "mcpName": "io.github.xanguard-tech/xanguard-mcp-server",
-  "description": "Official Model Context Protocol (MCP) server for Xanguard's sub-second X (Twitter) monitoring and lookup API.",
+  "description": "Official Model Context Protocol (MCP) server for Xanguard's sub-second Twitter/X monitoring and lookup API.",
   "type": "module",
   "bin": {
     "xanguard-mcp-server": "./dist/index.js"
@@ -11,6 +11,8 @@
     "dist",
     "skills",
     ".claude-plugin",
+    "mcp.json",
+    ".mcp.json",
     "server.json",
     "glama.json",
     "README.md",

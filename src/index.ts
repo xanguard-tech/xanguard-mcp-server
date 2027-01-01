@@ -41,7 +41,7 @@ function safeParseJson(text: string): unknown {
 function createXanguardMcp(apiKeyOverride?: string) {
   const server = new McpServer({
     name: "xanguard-mcp-server",
-    version: "0.1.0",
+    version: "0.1.1",
   });
 
   // 1. Zero-key live latency benchmark and 90-day uptime tool

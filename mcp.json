@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xanguard": {
+      "command": "npx",
+      "args": ["-y", "github:xanguard-tech/xanguard-mcp-server"]
+    }
+  }
+}
