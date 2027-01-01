@@ -18,5 +18,7 @@
     "Use xanguard_configure_stream to set ocr_mode ('inline', 'followup', 'off'), late_delivery, immediate, and timing; reconnect active WebSockets to apply.",
     "Use xanguard_add_target, xanguard_list_targets, and xanguard_remove_target to manage monitored Twitter/X handles.",
     "For full WebSocket opcode and REST API docs, also consult /xanguard-tech/xanguard-docs on Context7."
-  ]
+  ],
+  "url": "https://context7.com/xanguard-tech/xanguard-mcp-server",
+  "public_key": "pk_NOkLWmN8w10IX3cJmxawn"
 }
