@@ -39,7 +39,7 @@ function safeParseJson(text) {
 function createXanguardMcp(apiKeyOverride) {
   const server = new McpServer({
     name: "xanguard-mcp-server",
-    version: "0.1.1"
+    version: "0.1.2"
   });
   server.tool(
     "xanguard_live_latency",

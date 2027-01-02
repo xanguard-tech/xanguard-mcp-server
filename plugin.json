@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "xanguard",
+  "displayName": "Xanguard",
+  "version": "0.1.2",
+  "description": "Real-time Twitter/X WebSocket and REST API skill and MCP server for live posts, deleted tweets, follow events, profile updates, image OCR, and live latency telemetry.",
+  "author": {
+    "name": "Xanguard",
+    "email": "support@xanguard.tech",
+    "url": "https://xanguard.tech"
+  },
+  "homepage": "https://docs.xanguard.tech/b2b/",
+  "repository": "https://github.com/xanguard-tech/xanguard-mcp-server",
+  "license": "MIT",
+  "keywords": [
+    "twitter",
+    "x",
+    "websocket",
+    "mcp",
+    "real-time"
+  ],
+  "privacyPolicyUrl": "https://xanguard.tech/privacy/",
+  "termsOfServiceUrl": "https://xanguard.tech/terms/"
+}

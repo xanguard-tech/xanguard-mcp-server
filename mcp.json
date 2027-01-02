@@ -1,8 +1,13 @@
 {
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
   "mcpServers": {
     "xanguard": {
+      "type": "stdio",
       "command": "npx",
-      "args": ["-y", "github:xanguard-tech/xanguard-mcp-server"]
+      "args": [
+        "-y",
+        "github:xanguard-tech/xanguard-mcp-server"
+      ]
     }
   }
 }

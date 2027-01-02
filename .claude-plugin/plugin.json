@@ -1,6 +1,6 @@
 {
   "name": "xanguard",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Official Xanguard real-time Twitter/X WebSocket and REST API skill and MCP server (live latency checks, deleted tweets, follow/unfollow events, profile updates, image OCR, and reconnect replay).",
   "author": {
     "name": "Xanguard",

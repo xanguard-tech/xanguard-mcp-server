@@ -2,10 +2,11 @@
 
 Official Model Context Protocol (MCP) server and coding-agent skill for [Xanguard](https://xanguard.tech/b2b/)'s sub-second X (Twitter) monitoring and lookup API.
 
+![Xanguard WS Latency](https://img.shields.io/endpoint?url=https://xanguard.tech/badge/latency.json)
 [![xanguard-tech/xanguard-mcp-server MCP server](https://glama.ai/mcp/servers/xanguard-tech/xanguard-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/xanguard-tech/xanguard-mcp-server)
 
-- **Live 7-day B2B WebSocket telemetry (01/01/2027 13:01 UTC, [speed.json](https://xanguard.tech/speed.json)):** `p25 = 170 ms`, **`p50 = 199 ms`**, `p90 = 346 ms`, **`p95 = 424 ms`**, **`p99 = 611 ms`**, `73.3%` under 250 ms, **`99.9%` under 1s** (`n = 228,677` tweets, `2,697` tracked handles), **`100.0%` 30d/90d uptime** (`0` incidents).
-- **Pricing:** Flat-rate B2B plans start at `$49/mo` (`10` handles), `$99/mo` (`25`), `$129/mo` (`50`), up to `10,000` handles, paid in SOL with no auto-renew ([pricing](https://xanguard.tech/b2b/pricing/)). Free 24-hour evaluation keys are available via [@Xanguard_Support_bot](https://t.me/Xanguard_Support_bot) or [xanguard.tech/contact/](https://xanguard.tech/contact/).
+- **Live 7-day B2B WebSocket telemetry (02/01/2027 08:00 UTC, [speed.json](https://xanguard.tech/speed.json)):** `p25 = 170 ms`, **`p50 = 199 ms`**, `p90 = 345 ms`, **`p95 = 421 ms`**, **`p99 = 608 ms`**, `73.2%` under 250 ms, **`99.9%` under 1s** (`n = 239,644` tweets, `2,722` tracked handles), **`100.0%` 30d/90d uptime** (`0` incidents).
+- **Pricing:** B2B WebSocket plans start at `$49/mo` (`10` handles), `$99` (`25`), `$129` (`50`), `$449` (`250`), `$1,125` (`1,000`), scaling up to `10,000` handles; optional REST Data from `$149/mo` (`15M` credits) ([pricing](https://xanguard.tech/b2b/pricing/)). Consumer Telegram alerts include 1 handle free in [@Xanguard_bot](https://t.me/Xanguard_bot); free B2B trials are available via [@Xanguard_Support_bot](https://t.me/Xanguard_Support_bot) or [xanguard.tech/contact/](https://xanguard.tech/contact/).
 
 ## Zero-Key Quickstart
 
@@ -67,8 +68,8 @@ Listens on `http://127.0.0.1:8788/mcp` by default and never logs authorization h
 This repository also ships:
 
 1. `skills/xanguard/SKILL.md`: Compatible coding-agent skill (zero unverified package install commands).
-2. `mcp.json`, `.mcp.json`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json`: Portable agent plugin and Claude plugin catalog manifests.
-3. `server.json` (Official MCP Registry `io.github.xanguard-tech/xanguard-mcp-server` `v0.1.1` with `.mcpb` desktop bundle, GitHub Actions OIDC via Cosign-verified `mcp-publisher` `v1.8.67`), `glama.json`, and `smithery.yaml`.
+2. `plugin.json`, `mcp.json`, `.mcp.json`, `.claude-plugin/plugin.json`, and `.claude-plugin/marketplace.json`: Portable Agent Plugins v1.1.0 and Claude plugin catalog manifests.
+3. `server.json` (Official MCP Registry `io.github.xanguard-tech/xanguard-mcp-server` `v0.1.2` with `.mcpb` desktop bundle, GitHub Actions OIDC via Cosign-verified `mcp-publisher` `v1.8.67`), `glama.json`, and `smithery.yaml`.
 
 ## Glama MCP Directory
 

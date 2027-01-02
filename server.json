@@ -3,7 +3,7 @@
   "name": "io.github.xanguard-tech/xanguard-mcp-server",
   "title": "Xanguard Real-Time Twitter/X MCP Server",
   "description": "Sub-second Twitter/X monitoring, watchlist tools, profile/post lookups, and live latency checks.",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "websiteUrl": "https://docs.xanguard.tech/b2b/",
   "icons": [
     {
@@ -28,8 +28,8 @@
   "packages": [
     {
       "registryType": "mcpb",
-      "identifier": "https://github.com/xanguard-tech/xanguard-mcp-server/releases/download/v0.1.1/xanguard-mcp-server.mcpb",
-      "fileSha256": "ed73baf6108f66fd39d03539b990bf05529ed6232c7aefd081634d7e7f1fdb22",
+      "identifier": "https://github.com/xanguard-tech/xanguard-mcp-server/releases/download/v0.1.2/xanguard-mcp-server.mcpb",
+      "fileSha256": "cb3c8fe1f1b50c964b3d5f753f3557285bc61c2fad3b29fe169870f0bd5abf62",
       "transport": {
         "type": "stdio"
       }

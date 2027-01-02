@@ -1,9 +1,10 @@
 ---
 name: xanguard
 description: "Integrate Xanguard's sub-second Twitter/X WebSocket and B2B REST API for live posts, deletes, follows, profile changes, image OCR, reconnect replay, and live latency telemetry."
-version: "1.1.1"
+version: "1.1.2"
 author: Xanguard
 license: MIT
+compatibility: "Designed for Claude Code, Cursor, Codex, Hermes Agent, and MCP-compatible AI coding agents; requires Node.js 18+ or npx."
 category: api-development
 tags: [twitter, x, websocket, rest-api, real-time, mcp, prediction-markets, crypto]
 allowed-tools: [xanguard_live_latency, xanguard_status, xanguard_list_targets, xanguard_add_target, xanguard_remove_target, xanguard_configure_stream, xanguard_lookup_profile, xanguard_get_tweet]
@@ -15,13 +16,13 @@ allowed-tools: [xanguard_live_latency, xanguard_status, xanguard_list_targets, x
 
 Guide and MCP toolset for integrating Xanguard's sub-second B2B Twitter/X WebSocket and REST API (`https://api.xanguard.tech`, `wss://api.xanguard.tech`). Covers real-time posts, replies, quotes, reposts, deleted-tweet recovery, follow/unfollow events, new-follower alerts, profile updates, configurable image OCR, reconnect replay, and live profile or tweet lookups.
 
-Xanguard runs on proprietary real-time infrastructure. Live measured B2B WebSocket 7-day telemetry (as of 01/01/2027 13:01 UTC at `https://xanguard.tech/speed.json`): median `199 ms` (`p25 170 ms`, `p90 346 ms`, `p95 424 ms`, `p99 611 ms`, `99.9%` under 1 second across `228,677` events, `100.0%` 90-day uptime with `0` incidents).
+Xanguard runs on proprietary real-time infrastructure. Live measured B2B WebSocket 7-day telemetry (as of 02/01/2027 08:00 UTC at `https://xanguard.tech/speed.json`): median `199 ms` (`p25 170 ms`, `p90 345 ms`, `p95 421 ms`, `p99 608 ms`, `99.9%` under 1 second across `239,644` events, `100.0%` 90-day uptime with `0` incidents).
 
 ## Prerequisites
 
 1. Node.js 18+ to run `@xanguard/mcp-server` over stdio or Streamable HTTP.
 2. Zero API key is needed to inspect live latency and uptime via `xanguard_live_latency`.
-3. For watchlist management, stream configuration, and lookups, obtain an active Xanguard B2B API key (`dt_` prefix; flat-rate plans start at `$49/mo` for 10 tracked handles, `$99/mo` for 25, `$129/mo` for 50, up to `10,000` handles; free 24-hour evaluation keys are available via `@Xanguard_Support_bot` or `https://xanguard.tech/contact/`).
+3. For watchlist management, stream configuration, and lookups, obtain an active Xanguard B2B API key (`dt_` prefix; flat-rate WebSocket plans start at `$49/mo` for 10 tracked handles, `$99` for 25, `$129` for 50, `$449` for 250, `$1,125` for 1,000, scaling up to `10,000` handles; optional REST Data from `$149/mo` for 15M credits; free B2B trial keys are available via `@Xanguard_Support_bot` or `https://xanguard.tech/contact/`).
 4. Always load the key from the `XANGUARD_API_KEY` environment variable; never hardcode or commit keys.
 5. Authenticate REST requests via `Authorization: Bearer <KEY>` or `X-API-Key: <KEY>` headers only (never `?api_key=`, which returns HTTP `401 key_in_query`).
 
